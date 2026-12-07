@@ -16,18 +16,8 @@ ion IDE
 4. The output square value is stored in Port 2 (P2).
 
 ## PROGRAM
-```
-<img width="642" height="850" alt="image" src="https://github.com/user-attachments/assets/dca7d725-d09e-4c97-b57c-9982b4c05399" />
+<img width="642" height="850" alt="image" src="https://github.com/user-attachments/assets/76abbaac-e565-40cd-97a1-45fd10913bc0" />
 
-
-
-
-
-
-
-
-
-```
 
 ## OUTPUT
 
@@ -52,17 +42,8 @@ To write and execute an Assembly language program for finding the cube of a give
 4. The output cube value is stored in a memory location.
 
 ## PROGRAM
-```
+<img width="678" height="1223" alt="image" src="https://github.com/user-attachments/assets/978ee435-528b-4442-b601-b80751546b46" />
 
-<img width="678" height="1223" alt="image" src="https://github.com/user-attachments/assets/46adfb7b-97ab-47dd-8661-02ac9abc8f63" />
-
-
-
-
-
-
-
-```
 
 
 ## OUTPUT
